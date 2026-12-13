@@ -12202,5 +12202,59 @@
         "weathercode": 2
       }
     }
+  },
+  {
+    "date": "2026-12-13",
+    "fetched_at": "2026-12-13T23:40:39Z",
+    "cities": {
+      "Madrid": {
+        "temp_max": 12.0,
+        "temp_min": -1.6,
+        "precipitation": 0.0,
+        "windspeed_max": 3.7,
+        "sunshine_hours": 8.7,
+        "weathercode": 45
+      },
+      "Barcelona": {
+        "temp_max": 15.7,
+        "temp_min": 9.1,
+        "precipitation": 0.0,
+        "windspeed_max": 10.0,
+        "sunshine_hours": 8.8,
+        "weathercode": 2
+      },
+      "Valencia": {
+        "temp_max": 18.4,
+        "temp_min": 5.9,
+        "precipitation": 0.0,
+        "windspeed_max": 6.5,
+        "sunshine_hours": 9.0,
+        "weathercode": 0
+      },
+      "Sevilla": {
+        "temp_max": 18.8,
+        "temp_min": 5.4,
+        "precipitation": 0.0,
+        "windspeed_max": 7.7,
+        "sunshine_hours": 9.1,
+        "weathercode": 1
+      },
+      "Bilbao": {
+        "temp_max": 15.9,
+        "temp_min": 9.5,
+        "precipitation": 0.0,
+        "windspeed_max": 6.2,
+        "sunshine_hours": 8.0,
+        "weathercode": 3
+      },
+      "Zaragoza": {
+        "temp_max": 14.9,
+        "temp_min": 5.5,
+        "precipitation": 0.0,
+        "windspeed_max": 14.4,
+        "sunshine_hours": 8.3,
+        "weathercode": 2
+      }
+    }
   }
 ]
